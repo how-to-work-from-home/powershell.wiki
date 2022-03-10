@@ -1,8 +1,6 @@
-# Welcome to the PowerShell Wiki Page!
-
+### [Back to Home](https://github.com/how-to-work-from-home/powershell/wiki)
 The PowerShell script below will calculate your current salary and compare it to the new salary. Hope you find it useful 👍
-
-<pre>
+```
 #-------------------------------------------------------------------------------------------------#
 # Title:          Salary Calculator                                                               #
 # Description:    Calculates the current and future Salary and compares the difference.           #
@@ -123,7 +121,4 @@ $output = $(
     "")
 $output
 $output | clip
-
-
-### END
-</pre>
+```
